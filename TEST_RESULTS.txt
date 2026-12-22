@@ -1,0 +1,2 @@
+PASS: Python compilation, Linux virtual-display GUI startup (all three), Unbox workflow regression, PocketLedger sample totals and JSON export, PantryPilot matching and JSON export.
+Not tested: Windows/macOS, interactive GUI workflows, independent QC. Runtime not bundled.
